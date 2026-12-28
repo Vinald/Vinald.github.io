@@ -69,5 +69,5 @@ If you want the full history, check my [experience](/#experience) and [projects]
 - GitHub: [github.com/vinald](https://github.com/vinald)
 - LinkedIn: [linkedin.com/in/vinald12](https://linkedin.com/in/vinald12)
 - X: [@osamuelvinald](https://x.com/osamuelvinald)
-- Instagram: [@vxnald](https://instagram.com/vxnald)
-- Facebook: [facebook.com/vxnald](https://facebook.com/vxnald)
+- Instagram: [@osvinald](https://instagram.com/osvinald)
+- Facebook: [facebook.com/osvinald](https://facebook.com/osvinald)
