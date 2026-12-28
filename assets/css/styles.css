@@ -1039,3 +1039,43 @@ img[alt*="Certificate"]:hover, img[alt*="certificate"]:hover {
         gap: 4px;
     }
 }
+
+/* ==========================================================================
+   Blog post content - markdown tables
+   ========================================================================== */
+.post-content table {
+    width: 100%;
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    margin: 1.75rem 0;
+    font-size: 0.95rem;
+    font-family: var(--body);
+}
+
+.post-content th,
+.post-content td {
+    padding: 0.7rem 1.1rem;
+    border: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.post-content thead th {
+    background: var(--bg-elevated-2);
+    color: var(--accent-strong);
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.post-content tbody tr:nth-child(even) {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.post-content tbody td:first-child {
+    color: var(--text);
+    font-weight: 500;
+}
