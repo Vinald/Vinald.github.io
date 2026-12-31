@@ -1079,3 +1079,11 @@ img[alt*="Certificate"]:hover, img[alt*="certificate"]:hover {
     color: var(--text);
     font-weight: 500;
 }
+
+.post-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+    border: 1px solid var(--border);
+    margin: 1.25rem 0;
+}

@@ -47,6 +47,10 @@ Blocking narrows candidates cheaply before scoring: without it, matching is O(n 
 
 The middle "possible match" outcome is the actual design decision that matters here: the system says "I'm not sure" instead of guessing, and routes it to a records officer to confirm or reject. On a confirmed merge, the older record survives, the newer record's encounters are reassigned to it, and the newer row is marked `merged_into_id` rather than deleted, so the audit trail survives. The reviewer is recorded from the logged-in account.
 
+![mini-hie match review screen showing two candidate records side by side with per-field Jaro-Winkler scores](/assets/images/mini-hie-match-review.png)
+
+The review screen above is what actually settles a "possible match": both candidate records side by side, with the per-field score that put them there, so confirming or rejecting is an informed decision, not a guess from a single number.
+
 That reviewer-and-audit-log pattern is exactly what Stage 4 builds access roles on top of. Stage 4 also consent-guards individual encounter and lab-order lookups, not just the patient record itself, and adds admin account management (create, deactivate, reactivate), all audit-logged.
 
 ## Offline clinics, and what actually conflicts
