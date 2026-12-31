@@ -42,14 +42,11 @@ What drives me isn't the tech for its own sake. It's turning messy, real-world r
 
 Beyond day-to-day feature work, I'm actively picking up skills in a few directions right now:
 
-- **Performance and load testing for telephony infrastructure**: simulating concurrent call traffic against a PBX/IVR stack to find where it buckles under load, and reading through the database and cache layers underneath it to understand why.
-- **Conversational AI and voice interfaces**: NLU-based bot design, and wiring self-hosted speech-to-text/text-to-speech pipelines into voice-driven applications so people can get answers by just talking.
-- **Observability for production health platforms**: building small dashboards that monitor live and staging instances so problems get caught before they're reported.
-- **AI-agent-assisted systems exploration**: using agentic tooling to understand app and binary behavior I didn't write, which has been a surprisingly good way to get better at reading unfamiliar codebases fast.
-- **Productized, white-label front-end templates**: building reusable Next.js/Tailwind sites backed by a headless CMS, so a new client site is a re-skin instead of a rebuild.
-- **Security-conscious offline-first mobile patterns**: local encryption, biometric/PIN-gated storage, and designing mobile apps that work fully without a network connection.
-- **System design**: working through how to decompose a system into services, where state should live, caching and queuing strategies, and designing for failure instead of just the happy path.
-- **Systems and information security**: secure-by-default configuration, threat modeling, and hardening the infrastructure and applications I ship rather than bolting security on after the fact.
+- **Telephony performance and observability**: load-testing a PBX/IVR stack to find where it buckles under concurrent call traffic, and building small dashboards that catch problems in production before they're reported.
+- **Conversational AI and voice interfaces**: NLU-based bot design, self-hosted speech-to-text/text-to-speech pipelines, and using agentic tooling to read and understand codebases I didn't write.
+- **System design and security as one habit, not two**: decomposing a system into services with failure in mind from the start, paired with secure-by-default configuration and threat modeling rather than bolting security on after the fact.
+- **Security-conscious offline-first mobile patterns**: local encryption, biometric/PIN-gated storage, and apps that work fully without a network connection.
+- **Productized, white-label front-end templates**: reusable Next.js/Tailwind sites backed by a headless CMS, so a new client site is a re-skin instead of a rebuild.
 
 None of this is finished learning. It's what's currently on my plate, and some of it will probably turn into its own post once I have something concrete to say.
 
