@@ -1,8 +1,72 @@
 <section id="projects" class="py-3 px-2 py-md-4 px-md-3">
     {% include section-header.html index="02" label="Projects" caption="Selected Work" title="Projects" %}
 
-    <!-- Visible: first 4 projects -->
+    <!-- Visible: newest 3 + first 4 established projects -->
     <div class="row row-cols-1 row-cols-md-2 g-4">
+
+        <div class="col">
+            <div class="card bg-dark text-light h-100">
+                <img src="/assets/images/nald-store-home.jpg" class="card-img-top img-fluid rounded-3" alt="Nald Store storefront home" style="height: 200px; object-fit: cover; object-position: top" />
+                <div class="card-body">
+                    <h3 class="card-title">Nald Store - Uganda E-Commerce Marketplace</h3>
+                    <p class="card-text">Single-store online marketplace for Uganda with UGX pricing: typo-tolerant search, email/Google sign-in with verification, MTN MoMo/Airtel Money/Stripe checkout, delivery zones and pickup stations, SMS order tracking, voucher codes, returns and refunds, and an owner dashboard with a point of sale, two-step (TOTP) staff login, and sales reports with CSV export. Django REST API (Celery, Redis, Postgres, gunicorn/nginx) and a Next.js storefront, fully dockerized.</p>
+                    <div class="d-flex flex-wrap gap-1 mt-2">
+                        <span class="badge bg-warning text-dark">Django</span>
+                        <span class="badge bg-warning text-dark">Next.js</span>
+                        <span class="badge bg-warning text-dark">PostgreSQL</span>
+                        <span class="badge bg-warning text-dark">Redis</span>
+                        <span class="badge bg-warning text-dark">Celery</span>
+                        <span class="badge bg-warning text-dark">Docker</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <a href="https://github.com/Vinald/ecommerce-web-application" class="btn btn-outline-light" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card bg-dark text-light h-100">
+                <img src="/assets/images/homeroom-admin-dashboard.png" class="card-img-top img-fluid rounded-3" alt="Homeroom admin dashboard" style="height: 200px; object-fit: cover; object-position: top" />
+                <div class="card-body">
+                    <h3 class="card-title">Homeroom - School Management System</h3>
+                    <p class="card-text">Self-hosted school management system covering students, classes, attendance, grades and PDF report cards, fees with PDF receipts and CSV reports, email notifications and self-service password reset, and a parent portal, with a school's own public website (including a mobile nav menu) built in. Each deployment runs one school on its own database behind Caddy with automatic HTTPS, shipped as versioned Docker images so one image serves any school's domain. Includes a deterministic, read-only "Ask AI" assistant over the school's own data. v2.0, 55 tests.</p>
+                    <div class="d-flex flex-wrap gap-1 mt-2">
+                        <span class="badge bg-warning text-dark">Django 6</span>
+                        <span class="badge bg-warning text-dark">DRF</span>
+                        <span class="badge bg-warning text-dark">Next.js 16</span>
+                        <span class="badge bg-warning text-dark">React 19</span>
+                        <span class="badge bg-warning text-dark">PostgreSQL</span>
+                        <span class="badge bg-warning text-dark">Docker</span>
+                    </div>
+                </div>
+                <div class="card-footer">
+                    <a href="https://github.com/Vinald/homeroom" class="btn btn-outline-light" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card bg-dark text-light h-100">
+                <img src="/assets/images/mini-hie-patients.png" class="card-img-top img-fluid rounded-3" alt="mini-hie patients by clinic" style="height: 200px; object-fit: cover; object-position: top" />
+                <div class="card-body">
+                    <h3 class="card-title">mini-hie</h3>
+                    <p class="card-text">A personal project simulating a small Health Information Exchange: recognizing the same patient across clinics via weighted probabilistic matching, recording diagnoses and labs in ICD-10/LOINC via FHIR R4, consent-gated cross-clinic history with audit logs, monthly aggregate reporting to DHIS2, and offline clinics that sync and resolve conflicts later.</p>
+                    <div class="d-flex flex-wrap gap-1 mt-2">
+                        <span class="badge bg-warning text-dark">Java</span>
+                        <span class="badge bg-warning text-dark">Spring Boot</span>
+                        <span class="badge bg-warning text-dark">MySQL</span>
+                        <span class="badge bg-warning text-dark">FHIR R4</span>
+                        <span class="badge bg-warning text-dark">HAPI FHIR</span>
+                        <span class="badge bg-warning text-dark">Docker</span>
+                    </div>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <a href="/blog/building-a-mini-health-information-exchange/" class="btn btn-info">Read Blog</a>
+                    <a href="https://github.com/Vinald/mini-hie" class="btn btn-outline-light" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
 
         <div class="col">
             <div class="card bg-dark text-light h-100">
