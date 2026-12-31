@@ -53,7 +53,7 @@ None of these were found by a user filing a bug report. They were found by treat
 
 ## Shipping it
 
-Multi-arch Docker images (amd64/arm64) publish to GHCR on every version tag, so running it doesn't require building locally:
+Multi-arch Docker images (amd64/arm64) publish to GHCR on every version tag, so running it doesn't require building locally. The two mounted volumes matter: `media/` is where generated prompts land, and `models/` is where Kokoro's weights get cached after the first download, so neither one disappears on a container restart.
 
 ```bash
 docker run -d --name asterisk-audio -p 8000:8000 \
