@@ -2,10 +2,10 @@
     <div class="container">
         {% include section-header.html index="07" label="Certificates" caption="Credentials" title="Certificates" %}
 
-        <!-- Visible: first 2 rows (6 certificates) -->
-        <div class="row g-4">
+        <!-- Visible: first 2 rows (4 certificates) -->
+        <div class="row row-cols-1 row-cols-md-2 g-4">
 
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">HSR2026 - 9th Global Symposium on Health Systems Research</h5>
@@ -15,7 +15,7 @@
                 </div>
             </div>
 
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">Responsible Conduct of Research for Engineers</h5>
@@ -26,7 +26,7 @@
             </div>
 
             <!-- Technical certificates first -->
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">JavaScript</h5>
@@ -36,7 +36,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">Python</h5>
@@ -46,7 +46,13 @@
                     </div>
                 </div>
             </div>
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+
+        </div>
+
+        <!-- Hidden: remaining certificates, shown via toggle -->
+        <div class="row row-cols-1 row-cols-md-2 g-4 mt-0" id="more-certificates" style="display: none">
+
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">Python, AI, Robotics and Embedded Systems</h5>
@@ -55,13 +61,7 @@
                     </div>
                 </div>
             </div>
-
-        </div>
-
-        <!-- Hidden: remaining 3 certificates, shown via toggle -->
-        <div class="row g-4 mt-0" id="more-certificates" style="display: none">
-
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">Project Management</h5>
@@ -72,7 +72,7 @@
             </div>
 
             <!-- Domain-specific / research certificates -->
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">Social-Behavioral-Educational (SBE) Comprehensive</h5>
@@ -81,7 +81,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">Biomedical Data or Specimens Only Research</h5>
@@ -90,7 +90,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-xxl-3 col-lg-4 col-md-6">
+            <div class="col">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
                         <h5 class="card-title text-warning mb-3">GCP – Social and Behavioral Research Best Practices</h5>
@@ -120,7 +120,7 @@ function toggleCertificates() {
         btn.classList.replace('btn-warning', 'btn-outline-warning');
     } else {
         more.style.display = 'none';
-        btn.textContent = 'Show More Certificates (3)';
+        btn.textContent = 'Show More Certificates (5)';
         btn.classList.replace('btn-outline-warning', 'btn-warning');
     }
 }

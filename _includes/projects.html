@@ -1,7 +1,7 @@
 <section id="projects" class="py-3 px-2 py-md-4 px-md-3">
     {% include section-header.html index="02" label="Projects" caption="Selected Work" title="Projects" %}
 
-    <!-- Visible: newest 3 + first 4 established projects -->
+    <!-- Visible: first 2 rows (4 projects) -->
     <div class="row row-cols-1 row-cols-md-2 g-4">
 
         <div class="col">
@@ -90,6 +90,11 @@
             </div>
         </div>
 
+    </div>
+
+    <!-- Hidden: remaining projects, shown via toggle -->
+    <div class="row row-cols-1 row-cols-md-2 g-4 mt-0" id="more-projects" style="display: none">
+
         <div class="col">
             <div class="card bg-dark text-light h-100">
                 <img src="/assets/images/asterisk-generator.png" class="card-img-top img-fluid rounded-3" alt="Asterisk Audio & Transcription UI" style="height: 200px; object-fit: cover; object-position: top" />
@@ -161,11 +166,6 @@
                 </div>
             </div>
         </div>
-
-    </div>
-
-    <!-- Hidden: remaining 8 projects, shown via toggle -->
-    <div class="row row-cols-1 row-cols-md-2 g-4 mt-0" id="more-projects" style="display: none">
 
         <div class="col">
             <div class="card bg-dark text-light h-100">
@@ -480,7 +480,7 @@ function toggleProjects() {
         btn.classList.replace('btn-warning', 'btn-outline-warning');
     } else {
         more.style.display = 'none';
-        btn.textContent = 'Show More Projects (13)';
+        btn.textContent = 'Show More Projects (16)';
         btn.classList.replace('btn-outline-warning', 'btn-warning');
     }
 }
