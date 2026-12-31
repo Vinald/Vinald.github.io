@@ -7,7 +7,7 @@ tags: [java, spring-boot, fhir, health-tech]
 
 A patient visits Clinic A, gets a lab test, then months later walks into Clinic B across town. Does Clinic B know it's the same person? Can it see the earlier result? And at the end of the month, does the Ministry of Health get an accurate total that doesn't quietly double-count that one patient?
 
-That's the exact gap mini-hie exists to explore: a personal Java project simulating a small Health Information Exchange, the system in the middle that lets a patient be recognized across clinics, lets diagnoses and lab results be recorded in standard medical codes, and lets the Ministry get its monthly totals.
+That's the exact gap [mini-hie](https://github.com/Vinald/mini-hie) exists to explore: a personal Java project simulating a small Health Information Exchange, the system in the middle that lets a patient be recognized across clinics, lets diagnoses and lab results be recorded in standard medical codes, and lets the Ministry get its monthly totals.
 
 ## Why build this instead of just reading about it
 
