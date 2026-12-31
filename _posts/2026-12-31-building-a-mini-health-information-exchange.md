@@ -45,7 +45,9 @@ flowchart TD
 
 Blocking narrows candidates cheaply before scoring: without it, matching is O(n squared) and stops scaling past a few thousand patients. An exact national ID match skips scoring entirely via an indexed lookup. Otherwise, Jaro-Winkler similarity (Apache Commons Text) is weighted across fields: family name 0.35, birth date 0.30, given name 0.15, phone 0.15, gender 0.05, with partial credit when a birth date matches in year but not day.
 
-The middle "possible match" outcome is the actual design decision that matters here: the system says "I'm not sure" instead of guessing, and routes it to a records officer to confirm or reject. On a confirmed merge, the older record survives, the newer record's encounters are reassigned to it, and the newer row is marked `merged_into_id` rather than deleted, so the audit trail survives. The reviewer is recorded from the logged-in account, which is exactly the kind of workflow Stage 4's access roles and audit logs build on top of. Stage 4 also consent-guards individual encounter and lab-order lookups, not just the patient record itself, and adds admin account management (create, deactivate, reactivate), all audit-logged.
+The middle "possible match" outcome is the actual design decision that matters here: the system says "I'm not sure" instead of guessing, and routes it to a records officer to confirm or reject. On a confirmed merge, the older record survives, the newer record's encounters are reassigned to it, and the newer row is marked `merged_into_id` rather than deleted, so the audit trail survives. The reviewer is recorded from the logged-in account.
+
+That reviewer-and-audit-log pattern is exactly what Stage 4 builds access roles on top of. Stage 4 also consent-guards individual encounter and lab-order lookups, not just the patient record itself, and adds admin account management (create, deactivate, reactivate), all audit-logged.
 
 ## Offline clinics, and what actually conflicts
 
