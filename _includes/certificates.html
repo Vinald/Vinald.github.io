@@ -1,6 +1,8 @@
 <section id="certificates" class="py-3 px-2 py-md-4 px-md-3 bg-dark text-light">
     <div class="container">
         {% include section-header.html index="07" label="Certificates" caption="Credentials" title="Certificates" %}
+
+        <!-- Visible: first 2 rows (6 certificates) -->
         <div class="row g-4">
 
             <div class="col-xxl-3 col-lg-4 col-md-6">
@@ -53,6 +55,12 @@
                     </div>
                 </div>
             </div>
+
+        </div>
+
+        <!-- Hidden: remaining 3 certificates, shown via toggle -->
+        <div class="row g-4 mt-0" id="more-certificates" style="display: none">
+
             <div class="col-xxl-3 col-lg-4 col-md-6">
                 <div class="card h-100 bg-secondary text-light border-0 shadow-sm">
                     <div class="card-body d-flex flex-column">
@@ -91,6 +99,29 @@
                     </div>
                 </div>
             </div>
+
+        </div>
+
+        <div class="text-center mt-4">
+            <button id="toggle-certificates-btn" class="btn btn-warning rounded-pill px-4 fw-bold" onclick="toggleCertificates()">
+                Show More Certificates
+            </button>
         </div>
     </div>
 </section>
+
+<script>
+function toggleCertificates() {
+    var more = document.getElementById('more-certificates');
+    var btn = document.getElementById('toggle-certificates-btn');
+    if (more.style.display === 'none' || more.style.display === '') {
+        more.style.display = 'flex';
+        btn.textContent = 'Show Less';
+        btn.classList.replace('btn-warning', 'btn-outline-warning');
+    } else {
+        more.style.display = 'none';
+        btn.textContent = 'Show More Certificates (3)';
+        btn.classList.replace('btn-outline-warning', 'btn-warning');
+    }
+}
+</script>
